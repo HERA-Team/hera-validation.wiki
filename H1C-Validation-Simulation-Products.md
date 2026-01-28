@@ -1,3 +1,5 @@
+# Overview
+
 The data for the H1C sims reported in the [H1C IDR2 Validation (Aguirre et al., 2021)](https://ui.adsabs.harvard.edu/abs/2021arXiv210409547A/abstract) are available upon 
 reasonable request.  For collaboration members, the paths on the NRAO machines are listed below.
 
@@ -6,6 +8,8 @@ There are three main versions of the simulated data, for different levels of pro
 1. Daily raw visibilities (equivalent to raw HERA observations in terms of format/content)
 2. Daily "processed" visibilities (processed by some portion of the analysis pipeline)
 3. LST-binned data suitable for power spectrum analysis.
+
+# Properties of the Simulations
 
 The simulated data has the following properties (see above linked paper for details):
 
@@ -22,9 +26,10 @@ The simulated data has the following properties (see above linked paper for deta
   * Cable Reflections
   * Cross-coupling
 
-Below, we specify for each of the three data versions where to find the data.
 
-### Daily Raw Visibilities
+# Where to find the files
+
+## Daily Raw Visibilities
 
 These reside in `/lustre/aoc/projects/hera/Validation/test-4.0.0/data/visibilities/245*/` (one folder per day of mock-observation).
 The files in each of these directories follow this naming convention: `zen.{jd_major}.{jd_minor}.{sky_component}.{state}.uvh5`.  
