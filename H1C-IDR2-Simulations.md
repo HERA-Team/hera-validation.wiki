@@ -29,9 +29,22 @@ The simulated data has the following properties (see above linked paper for deta
 
 # Where to find the files
 
+All the simulation outputs are kept on cold storage at NRAO, at this path:
+
+```
+/home/herastore02-1/Validation/H1C-IDR3/
+```
+
+Through the rest of this page we will refer to this as `$STORAGE` for brevity
+
 ## Daily Raw Visibilities
 
-These reside in `/lustre/aoc/projects/hera/Validation/test-4.0.0/data/visibilities/245*/` (one folder per day of mock-observation).
+These reside in 
+
+```$STORAGE/test-4.0.0/data/visibilities/245*/``` 
+
+There is one subfolder for each "day" of mock observations.
+
 The files in each of these directories follow this naming convention: `zen.{jd_major}.{jd_minor}.{sky_component}.{state}.uvh5`.  
 The `{sky_component}` indicates which sky models are present in the data, and can be one of
 
@@ -57,11 +70,12 @@ zen.2458098.32685.sum.uncal.ref_uncal.uvh5
 zen.2458098.32685.sum.uncal.uvh5
 ```
 
-### Daily Processed Visibilities
-We assume most users are not interested in this step, but it is included for completeness.
+## Daily Processed Visibilities
 
-These partially-processed visibilities are in 
-`/lustre/aoc/projects/hera/Validation/test-4.0.0/pipeline/245{jd}_{kind}/`,
+The partially-processed visibilities are in 
+
+```$STORAGE/test-4.0.0/pipeline/245{jd}_{kind}/```
+
 where `{kind}` represents which data was input to the processing, and can be one of
 
 * `foregrounds`: Just foregrounds (no EoR) with all systematics
@@ -72,7 +86,10 @@ Other combinations of mock observations (eg. `eor.corrupt`) were not processed.
 
 Each of these folders contains a number of files. Each file corresponds to a stage/product
 of processing, such as firstcal, abscal, smoothcal etc. For example, the files in 
-`/lustre/aoc/projects/hera/Validation/test-4.0.0/pipeline/2458098_foregrounds/` are:
+
+```$STORAGE/test-4.0.0/pipeline/2458098_foregrounds/``` 
+
+are:
 
 ```
 2458098_foregrounds/zen.2458098.49089.foregrounds.corrupt.abs.calfits
@@ -93,10 +110,12 @@ of processing, such as firstcal, abscal, smoothcal etc. For example, the files i
 
 The fully-processed files end with `.smooth_abs_vis.uvh5`.
 
-### LST-Binned Data
+## LST-Binned Data
 
 The final LST-binned data suitable for power spectrum analysis is in 
-`/lustre/aoc/projects/hera/Validation/test-4.0.0/pipeline/LSTBIN/`.  
+
+```$STORAGE/test-4.0.0/pipeline/LSTBIN/```.  
+
 Within this directory, the LST-binned data for different combinations
 of input models and processing is kept in different directories, namely:
 
