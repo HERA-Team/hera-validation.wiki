@@ -32,10 +32,12 @@ The simulated data has the following properties (see above linked paper for deta
 All the simulation outputs are kept on cold storage at NRAO, at this path:
 
 ```
-/home/herastore02-1/Validation/H1C-IDR3/
+/lustre/aoc/projects/hera/Validation/H1C-IDR2/
 ```
 
-Through the rest of this page we will refer to this as `$STORAGE` for brevity
+Through the rest of this page we will refer to this as `$STORAGE` for brevity.
+
+Note that this directory is actually a symlink to cold storage (`/home/herastore02-1/Validation/H1C-IDR2`)
 
 ## Daily Raw Visibilities
 
