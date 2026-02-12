@@ -16,7 +16,7 @@ The simulations have the following components:
 
 All simulation products can be found in 
 
-```/lustre/aoc/projects/Validation/DataReleases/H6C-IDR2/```
+```/lustre/aoc/projects/hera/Validation/DataReleases/H6C-IDR2/```
 
 Note however that this directory is merely a symlink to cold storage. If you would like to work with the files extensively on NRAO, staging them back onto `lustre` is recommended. For the remainder of this document, this directory will be called `$BASE`.
 
