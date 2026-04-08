@@ -60,7 +60,7 @@ This data has been processed through the HERA analysis pipeline, and has the sam
 
 If you prefer to look at only a few baselines, but a wide range of times, that data can be found in 
 
-```$BASE/lstbin-outputs/v3.1-simultaneous-inpaint/inpaint/single-baseline-files/zen.LST.baseline.*.sum.uvh5```
+```$BASE/lstbin-outputs/v3.1-simultaneous-inpaint/inpaint/single_baseline_files/zen.LST.baseline.*.sum.uvh5```
 
 
 ## Single-baseline power spectra
