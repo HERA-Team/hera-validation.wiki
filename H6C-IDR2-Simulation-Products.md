@@ -67,5 +67,5 @@ If you prefer to look at only a few baselines, but a wide range of times, that d
 
 These are stored in 
 
-```$BASE/lstbin-outputs/v3.1-simultaneous-inpaint/inpaint/single-baseline-files/zen.LST.baseline.*.sum.pspec.h5```
+```$BASE/lstbin-outputs/v3.1-simultaneous-inpaint/inpaint/single_baseline_files/zen.LST.baseline.*.sum.pspec.h5```
 
